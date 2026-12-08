@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BPM Links · SmartSpend AI</title>
+    <meta name="description" content="Websites and LinkedIn pages for BPM Links and SmartSpend AI, from our stall at Invest Telangana Global Summit 2026." />
+    <meta name="theme-color" content="#0b1527" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet" />
+    <style>
+      /* Same theme as the stall video: navy ground, mint accent, Outfit headings, Inter body. */
+      :root {
+        --ground: #0b1527;
+        --glow: #17305a;
+        --card: #132139;
+        --line: #25314a;
+        --ink: #ffffff;
+        --muted: #a9b8cc;
+        --green: #6fc18f;
+        --bpm: #1ab6dc;
+        --on-accent: #0b1527;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        min-height: 100vh;
+        background:
+          radial-gradient(520px 380px at 100% -60px, var(--glow) 0%, rgba(11, 21, 39, 0) 70%),
+          var(--ground);
+        color: var(--ink);
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.45;
+      }
+      main {
+        max-width: 480px;
+        margin: 0 auto;
+        padding: max(28px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+      }
+      .event { display: flex; align-items: center; gap: 14px; }
+      .event img { width: 128px; height: auto; flex: none; }
+      .event p { font-size: 13px; color: var(--muted); }
+      .eyebrow {
+        margin-top: 28px;
+        font-family: ui-monospace, "SF Mono", Menlo, monospace;
+        font-size: 12px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--green);
+      }
+      h1 {
+        margin-top: 8px;
+        font-family: "Outfit", system-ui, sans-serif;
+        font-weight: 800;
+        font-size: 30px;
+        line-height: 1.12;
+        letter-spacing: -0.01em;
+      }
+      h1 span { color: var(--green); }
+      .card {
+        margin-top: 20px;
+        padding: 22px 20px 20px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+      }
+      .card .logo { display: block; height: 40px; width: auto; max-width: 100%; }
+      .card .logo.bpm { height: 54px; }
+      .card p { margin-top: 12px; font-size: 15px; color: var(--muted); }
+      .actions { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 52px;
+        padding: 0 14px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        transition: transform 0.12s ease, filter 0.12s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+      .btn svg { width: 18px; height: 18px; flex: none; }
+      .btn.web { color: var(--on-accent); }
+      .btn.in { color: var(--ink); border: 1.5px solid var(--line); background: rgba(255, 255, 255, 0.03); }
+      .bpm-card .btn.web { background: var(--bpm); }
+      .ss-card .btn.web { background: var(--green); }
+      footer { margin-top: 26px; font-size: 12px; color: var(--muted); text-align: center; }
+      @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="event">
+        <img src="itgs2026.webp" alt="Invest Telangana Global Summit 2026" />
+        <p>Thanks for visiting our stall.<br />Hyderabad · 7–9 Dec 2026</p>
+      </div>
+
+      <p class="eyebrow">Stay in touch</p>
+      <h1>Two companies. <span>One&nbsp;scan.</span></h1>
+
+      <section class="card bpm-card" aria-labelledby="bpm-name">
+        <img class="logo bpm" src="bpmlinks.webp" alt="" />
+        <h2 id="bpm-name" hidden>BPM Links</h2>
+        <p>Architecting &amp; building with AI to amplify business value.</p>
+        <div class="actions">
+          <a class="btn web" href="https://www.bpmlinks.com/?utm_source=itgs2026&amp;utm_medium=qr&amp;utm_campaign=summit_stall" aria-label="BPM Links website">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            Website
+          </a>
+          <a class="btn in" href="https://www.linkedin.com/company/bpmlinks/" aria-label="BPM Links on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+      <section class="card ss-card" aria-labelledby="ss-name">
+        <img class="logo" src="smartspendai.svg" alt="" />
+        <h2 id="ss-name" hidden>SmartSpend AI</h2>
+        <p>The AI-native FinOps solution. Proof first. Invoice after.</p>
+        <div class="actions">
+          <a class="btn web" href="https://smartspendai.com/?utm_source=itgs2026&amp;utm_medium=qr&amp;utm_campaign=summit_stall" aria-label="SmartSpend AI website">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            Website
+          </a>
+          <a class="btn in" href="https://www.linkedin.com/company/smartspendai/" aria-label="SmartSpend AI on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+      <footer>BPM Links · SmartSpend AI · Invest Telangana Global Summit 2026</footer>
+    </main>
+  </body>
+</html>
